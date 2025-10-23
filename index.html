@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My YorYor</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">TEANG SREYROTH</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">HOME</a></li>
+                <li><a href="#about">ABOUT ME</a></li>
+                <li><a href="#projects">PROJECTS</a></li>
+                <li><a href="#services">SERVICES</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+                <li>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <svg id="themeIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                </li>
+                <!-- <li><a href="#contact" class="cta-nav">LET'S TALK</a></li> -->
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-left">
+                    <!-- <div class="hero-subtitle">TEANG SREYROTH</div> -->
+                    <h1 class="hero-title">HAY! I'M <span class="highlight">TEANG SREYROTH</span><br>I'M A <span class="highlight">DEVOPS</span></h1>
+                    <p class="hero-description">I’m passionate about technology and DevOps. I’m interested in how systems work behind the scenes and enjoy learning tools like Jenkins, GitLab, Docker, and Ansible to automate tasks and make development smoother and more efficient.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn-primary">GET IN TOUCH</a>
+                        <div class="social-links">
+                            <a href="#" class="social-link">📘</a>
+                            <a href="#" class="social-link">📷</a>
+                            <a href="#" class="social-link">💼</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <!-- <div class="hero-image"></div> -->
+                     <img src="Img2.png" alt="Hero Image" class="hero-image">
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Companies -->
+    <!-- <section class="companies">
+        <div class="container">
+            <div class="companies-grid">
+                <div class="company-logo">logoipsum</div>
+                <div class="company-logo">LOGOIPSUM</div>
+                <div class="company-logo">logoipsum</div>
+                <div class="company-logo">LOGOIPSUM</div>
+                <div class="company-logo">logoipsum</div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <!-- <div class="about-image-container"></div> -->
+                     <img src="6.png" alt="About Image" class="about-image-container">
+                    <!-- <div class="circular-text">AVAILABLE</div> -->
+                </div>
+                <div class="about-text-content">
+                    <div class="about-text">ABOUT US</div>
+                    <h2 class="about-title">I AM AVAILABLE FOR <span class="highlight">UI UX DESIGN</span> PROJECT</h2>
+                    <p class="about-description">The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested. Sections 1.10.32 and 1.10.33 from "de Finibus Bonorum et Malorum" by Cicero are also reproduced in their exact original form, accompanied by English versions from the 1914 translation by H. Rackham.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">Google Review</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">1+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">0+</span>
+                            <span class="stat-label">Award Winning</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn-primary">GET IN TOUCH</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">MY WORK</div>
+                <h2 class="section-title">RECENT PROJECT</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <!-- <div class="project-image"></div> -->
+                    <img src="Img2.png" alt="Project Image" class="project-image">
+                    <div class="project-content">
+                        <h3 class="project-title">Website Design</h3>
+                        <p class="project-category">Web Design, App Design</p>
+                    </div>
+                    <a href="#" class="project-link">→</a>
+                </div>
+                <div class="project-card">
+                    <img src="Img2.png" alt="Project Image" class="project-image">
+                    <div class="project-content">
+                        <h3 class="project-title">Website Design</h3>
+                        <p class="project-category">Web Design, App Design</p>
+                    </div>
+                    <a href="#" class="project-link">→</a>
+                </div>
+                <div class="project-card">
+                    <img src="Img2.png" alt="Project Image" class="project-image">
+                    <div class="project-content">
+                        <h3 class="project-title">Website Design</h3>
+                        <p class="project-category">Web Design, App Design</p>
+                    </div>
+                    <a href="#" class="project-link">→</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="services-content">
+                <div class="section-subtitle">SERVICES</div>
+                <h2 class="services-title">The <span class="highlight">SERVICES</span> I AM PROVIDING</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3 class="service-title">Web Developer</h3>
+                    <p class="service-description">Creating beautiful, functional websites that engage users and drive results for your business.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3 class="service-title">DevOps</h3>
+                    <p class="service-description">Hosting your Website and Application.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3 class="service-title">UI/UX Design</h3>
+                    <p class="service-description">Crafting user-centered designs that balance aesthetics with functionality and usability.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚀</div>
+                    <h3 class="service-title">Business Strategy</h3>
+                    <p class="service-description">Developing strategic approaches to help your business achieve its digital transformation goals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-text-content">
+                    <div class="section-subtitle">CONTACT ME</div>
+                    <h2 class="contact-title">HAVE ANY PROJECT IN MIND? <span class="highlight">LET'S TALK</span></h2>
+                    <p class="contact-description">Feel free to reach out for collaborations or just a friendly hello!</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <span class="contact-text">071 25 94 667</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span class="contact-text">teangsreyroth80@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span class="contact-text">Phnom Penh</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" class="form-input" placeholder="Your Name" required>
+                    <input type="email" class="form-input" placeholder="Your Email" required>
+                    <textarea class="form-textarea" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn-primary">SEND MESSAGE</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <!-- <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">TEANG SREYROTH</div>
+                <p class="footer-description">Designing with passion and purpose to create impactful digital experiences.</p>
+                <div class="footer-social-links">
+                    <a href="#" class="social-link">📘</a>
+                    <a href="#" class="social-link">📷</a>
+                    <a href="#" class="social-link">💼</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Jenna. All rights reserved.</p>
+            </div>
+        </div>
+    </footer> -->
+                        
+</body>
+</html>
